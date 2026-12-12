@@ -1,0 +1,3 @@
+
+Sakshi Patel (V01123080) | Network architecture and simulation model; queue management and packet routing (model.py); model verification and testing (verify.py); simulation assumptions and methodology (report Sections II and IV)
+Dharnesh Somasundaram (V01076773) | Traffic profiles and Welch warm-up analysis; experimental execution and statistical analysis with confidence intervals (study.py); performance comparisons and paired t-tests; Little's Law analysis; results interpretation and conclusion (report Sections III, V, VI and VII, figures.py)
